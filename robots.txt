@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lechpublicidad-svg.github.io/LUIKA/sitemap.xml
